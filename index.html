@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aludip Vajilla | Catálogo Artesanal</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bulma@0.9.4/css/bulma.min.css">
+    <style>
+        :root {
+            --color-primario: #5d4037; /* Color tierra/artesanal */
+            --color-fondo: #fafafa;
+        }
+        body { background-color: var(--color-fondo); }
+        .hero { background-color: #ffffff; border-bottom: 1px solid #e0e0e0; }
+        .card { 
+            height: 100%; 
+            display: flex; 
+            flex-direction: column; 
+            border-radius: 8px;
+            overflow: hidden;
+            transition: transform 0.3s ease;
+        }
+        .card:hover { transform: translateY(-5px); }
+        .product-image { 
+            height: 300px; 
+            object-fit: cover; 
+            width: 100%;
+        }
+        .btn-whatsapp { 
+            background-color: #25d366; 
+            color: white; 
+            font-weight: bold; 
+            border: none;
+        }
+        .btn-whatsapp:hover { color: white; opacity: 0.9; }
+        .footer { padding: 3rem 1.5rem; background: #eeeeee; }
+    </style>
+</head>
+<body>
+
+    <section class="hero is-small">
+        <div class="hero-body has-text-centered">
+            <h1 class="title is-2" style="color: var(--color-primario); letter-spacing: 2px;">
+                ALUDIP VAJILLA
+            </h1>
+            <p class="subtitle is-6">Piezas únicas hechas a mano • Ramos Mejía</p>
+        </div>
+    </section>
+
+    <div class="container section">
+        <div class="columns is-multiline">
+            
+            <div class="column is-4">
+                <div class="card">
+                    <div class="card-image">
+                        <figure class="image">
+                            <img src="https://via.placeholder.com/600x600?text=Plato+Aludip" class="product-image" alt="Vajilla Artesanal">
+                        </figure>
+                    </div>
+                    <div class="card-content">
+                        <p class="title is-5">Plato Principal "Rústico"</p>
+                        <p class="subtitle is-6">Cerámica de alta temperatura, ideal para uso diario o gastronomía.</p>
+                        <a href="https://wa.me/5491112345678?text=Hola!%20Me%20interesa%20el%20Plato%20Rústico" 
+                           target="_blank" 
+                           class="button is-fullwidth btn-whatsapp">
+                            Consultar por WhatsApp
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="column is-4">
+                <div class="card">
+                    <div class="card-image">
+                        <figure class="image">
+                            <img src="https://via.placeholder.com/600x600?text=Cuenco+Artesanal" class="product-image" alt="Vajilla Artesanal">
+                        </figure>
+                    </div>
+                    <div class="card-content">
+                        <p class="title is-5">Cuenco / Bowl "Aludip"</p>
+                        <p class="subtitle is-6">Textura suave
